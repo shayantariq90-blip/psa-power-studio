@@ -1,0 +1,2 @@
+Load_ID,Connected_Bus_ID,Connected_Bus_Name,Rated_kV,Load_MVA,P_MW,Q_MVAR,PF_pct,ETAP_Load_Model
+Load_3,3,Bus_3,138.0,105.9481,100.0,35.0,94.39,100% Constant kVA

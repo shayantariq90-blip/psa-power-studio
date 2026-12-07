@@ -1,0 +1,4 @@
+Line_ID,Branch_ID,From_Bus_ID,To_Bus_ID,Nominal_kV,Length_km,R1_pu,X1_pu,B1_total_pu,R1_Ohm,X1_Ohm,Y1_Shunt_Total_S,R0_pu,X0_pu,X_R_Ratio,Rating_MVA,Ampacity_A,In_Service
+Line 1-2 (30 km),1,1,2,138.0,30.0,0.02,0.06,0.06,3.8088,11.4264,0.0003151,0.05,0.18,3.0,200.0,836.74,True
+Line 1-3 (120 km),2,1,3,138.0,120.0,0.08,0.24,0.05,15.2352,45.7056,0.0002625,0.2,0.72,3.0,180.0,753.07,True
+Line 2-3 (90 km),3,2,3,138.0,90.0,0.06,0.18,0.04,11.4264,34.2792,0.00021,0.15,0.54,3.0,180.0,753.07,True

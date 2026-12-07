@@ -1,0 +1,2 @@
+Project_Name,Base_MVA,Frequency_Hz,Bus_Count,Branch_Count,ETAP_Standard,Description
+3-Bus Research & ETAP Benchmark,100.0,60.0,3,3,ANSI / IEEE,"138 kV 3-bus looped transmission benchmark with 1 Slack bus, 1 PV generator bus, and 1 PQ industrial load bus; analytically exact Ybus for hand verification and ETAP cross-check."

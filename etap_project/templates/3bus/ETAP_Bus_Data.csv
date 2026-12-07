@@ -1,0 +1,4 @@
+Bus_ID,ETAP_Bus_Name,Description,Nominal_kV,Bus_Type,Initial_V_pct,Initial_Angle_deg,V_Min_pct,V_Max_pct,Shunt_G_MW,Shunt_B_MVAR,X_Pos,Y_Pos
+1,Bus_1,Bus 1 (Slack Gen),138.0,Slack,105.0,0.0,95.0,105.0,0.0,0.0,20.0,50.0
+2,Bus_2,Bus 2 (PV Gen),138.0,PV,104.0,0.0,95.0,105.0,0.0,0.0,75.0,78.0
+3,Bus_3,Bus 3 (PQ Load),138.0,PQ,100.0,0.0,95.0,105.0,0.0,0.0,75.0,22.0
